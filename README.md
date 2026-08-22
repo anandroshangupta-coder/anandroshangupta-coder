@@ -36,10 +36,10 @@
 ---
 
 ### 📌 Featured Projects
+- **[bank-marketing-inspection](https://github.com/anandroshangupta-coder/bank-marketing-inspection)** — Bank marketing data analysis using Python, Pandas, NumPy, Matplotlib & Seaborn. Covers data cleaning, EDA, visualization, and customer behavior analysis.
 - **[30-days-python-projects](https://github.com/anandroshangupta-coder/30-days-python-projects)** — 30 days of Python projects, beginner to intermediate, with clean code and documentation.
 - **[day-schedule](https://github.com/anandroshangupta-coder/day-schedule)** — A daily time management schedule tool.
 - **[focusflow_time_management](https://github.com/anandroshangupta-coder/focusflow_time_management)** — Focus and productivity through structured time management.
-
 ---
 
 ### 📫 Let's connect
