@@ -36,6 +36,7 @@
 ---
 
 ### 📌 Featured Projects
+- **[ecommerce-sales-data-analysis](https://github.com/anandroshangupta-coder/ecommerce-sales-data-analysis)** — E-commerce sales data analysis using Python, Pandas & Jupyter Notebook. Covers data cleaning, exploratory analysis, and sales trend visualization.
 - **[bank-marketing-data-analysis-](https://github.com/anandroshangupta-coder/bank-marketing-data-analysis-)** — Bank marketing data analysis using Python, Pandas, NumPy, Matplotlib & Seaborn. Covers data cleaning, EDA, visualization, and customer behavior analysis.
 - **[30-days-python-projects](https://github.com/anandroshangupta-coder/30-days-python-projects)** — 30 days of Python projects, beginner to intermediate, with clean code and documentation.
 - **[day-schedule](https://github.com/anandroshangupta-coder/day-schedule)** — A daily time management schedule tool.
