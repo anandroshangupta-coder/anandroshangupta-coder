@@ -1,5 +1,11 @@
 # Hi, I'm Anandroshan 👋
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
+  <img alt="anandroshangupta-coder's GitHub profile" src="dark_mode.svg" />
+</picture>
+
 🎓 Final-year BSc Computer Science student, transitioning into a **Data Analyst** role with a focus on **cloud-based analytics (AWS)**.
 
 📊 I enjoy turning raw data into decisions — SQL queries, dashboards, and automated pipelines are my playground.
